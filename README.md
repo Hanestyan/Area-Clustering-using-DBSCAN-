@@ -25,14 +25,15 @@ Proyek ini bertujuan untuk:
 ## 📂 Struktur Repositori
 
 ```text
-├── data/
+├── dataset/
 │   ├── rth_surabaya.csv               # Data mentah koordinat centroid RTH (hasil ekspor QGIS)
 │   └── hasil_dbscan_rth_surabaya.csv  # Data hasil klasterisasi DBSCAN
-├── script/
-│   └── rth_cluster.py                 # Skrip Python DBSCAN (Haversine Metric)
 ├── output/
-│   └── peta_tematik_rth_surabaya.png  # Hasil ekspor layout peta QGIS (opsional)
-└── README.md                          # Dokumentasi proyek
+│   └── Layout 1.png  # Hasil ekspor layout peta QGIS
+│   └── Layout 2.png
+└── rth cluster.py
+└── rth_clustering_dbscan.ipynb
+└── README.md  # Dokumentasi proyek
 ```
 
 ---
